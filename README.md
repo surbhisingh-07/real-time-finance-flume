@@ -1,8 +1,5 @@
 # BankPulse — Real-Time Data Analysis for Finance and Banking on Apache Flume
 
-**Academic Simulation / Prototype**  
-Mini Project | Department of Computer Science and Engineering | **Sapthagiri NPS University**
-
 ---
 
 ## Project Overview
@@ -116,13 +113,4 @@ npm run build
 
 ---
 
-## Team & Credits
 
-- **Institution:** Sapthagiri NPS University
-- **Department:** B.E. Computer Science and Engineering
-- **Team Members:**
-  - Sukrutha M
-  - Surbhi Kumari
-  - Supriya Mirji
-  - Vaishnavi M
-- **Project Guide:** Veena N, Assistant Professor, Department of CSE
