@@ -138,7 +138,3 @@ npm run build
 ```
 
 ---
-
-## 🚀 Live Demo
-
-👉 [View Live Prototype](https://real-time-finance-flume.vercel.app/)
