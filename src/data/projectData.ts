@@ -281,12 +281,19 @@ export const FUTURE_ROADMAP = [
   },
 ];
 
-export const TEAM_INFO = {
-  university: 'Sapthagiri NPS University',
-  department: 'B.E. Computer Science and Engineering',
-  projectTitle: 'Design and Implementation of Real-Time Data Analysis for Finance and Banking on Apache Flume',
-  guide: 'Veena N, Assistant Professor, Department of CSE',
-  members: ['Sukrutha M', 'Surbhi Kumari', 'Supriya Mirji', 'Vaishnavi M'],
+export const PROJECT_INFO = {
+  projectTitle:
+    'Design and Implementation of Real-Time Data Analysis for Finance and Banking on Apache Flume',
+  pipeline:
+    'Python Transaction Generator → transactions.log → Apache Flume Exec Source → Memory Channel → Logger Sink → Python Analysis',
+  description:
+    'BankPulse demonstrates how high-velocity financial transaction streams can be ingested, buffered, monitored, and analyzed in real time using Apache Flume’s Source–Channel–Sink architecture.',
+  highlights: [
+    'Continuous log tailing via Flume Exec Source (tail -F transactions.log)',
+    'In-memory buffering via Memory Channel (Capacity: 1000, Transaction Capacity: 100)',
+    'Console event delivery through Logger Sink with Python summary aggregation',
+    'Interactive Live Monitor, Recharts analytics, Transaction Simulator, and Test Suite',
+  ],
 };
 
 const RANDOM_TYPES: TransactionType[] = ['UPI', 'CARD', 'ATM', 'TRANSFER', 'MOBILE BANKING'];

@@ -1,5 +1,5 @@
 import React from 'react';
-import { TEAM_INFO } from '../data/projectData';
+import { PROJECT_INFO } from '../data/projectData';
 import { useSimulation } from '../context/SimulationContext';
 
 export const Footer: React.FC = () => {
@@ -10,11 +10,9 @@ export const Footer: React.FC = () => {
       <div className="mx-auto flex max-w-7xl flex-col gap-4 px-4 py-8 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
         <div>
           <p className="text-xs font-semibold text-slate-200">
-            BankPulse — Academic Simulation / Prototype
+            BankPulse — Real-Time Banking Analytics
           </p>
-          <p className="mt-1 text-xs text-slate-400">
-            {TEAM_INFO.projectTitle} · {TEAM_INFO.university}
-          </p>
+          <p className="mt-1 text-xs text-slate-400">{PROJECT_INFO.projectTitle}</p>
         </div>
         <div className="flex flex-wrap items-center gap-4 text-xs text-slate-400">
           <button onClick={() => setActivePage('dashboard')} className="hover:text-cyan-300">
@@ -27,7 +25,7 @@ export const Footer: React.FC = () => {
             Future Roadmap
           </button>
           <button onClick={() => setActivePage('about')} className="hover:text-cyan-300">
-            Team & Guide
+            About Project
           </button>
         </div>
       </div>

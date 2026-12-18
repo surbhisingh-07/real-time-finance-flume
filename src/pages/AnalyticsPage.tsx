@@ -188,7 +188,7 @@ export const AnalyticsPage: React.FC = () => {
                   strokeWidth={2.5}
                   dot={{ r: 3.5, fill: '#3b82f6', stroke: '#22d3ee', strokeWidth: 1.5 }}
                   activeDot={{ r: 5.5 }}
-                  isAnimationActive={true}
+                  isAnimationActive={false}
                 />
               </LineChart>
             </ResponsiveContainer>
@@ -217,6 +217,7 @@ export const AnalyticsPage: React.FC = () => {
                   outerRadius={95}
                   paddingAngle={4}
                   dataKey="value"
+                  isAnimationActive={false}
                 >
                   {statusData.map((entry) => (
                     <Cell key={entry.name} fill={STATUS_COLORS[entry.name]} stroke="none" />
@@ -261,7 +262,7 @@ export const AnalyticsPage: React.FC = () => {
                   }}
                   formatter={(value: number) => [formatINR(value), 'Amount']}
                 />
-                <Bar dataKey="amount" radius={[6, 6, 0, 0]}>
+                <Bar dataKey="amount" radius={[6, 6, 0, 0]} isAnimationActive={false}>
                   {amountBarData.map((entry) => {
                     const fill =
                       entry.status === 'SUCCESS'
@@ -303,7 +304,7 @@ export const AnalyticsPage: React.FC = () => {
                     name === 'count' ? [`${value} txns`, 'Count'] : [formatINR(value), 'Volume']
                   }
                 />
-                <Bar dataKey="count" radius={[6, 6, 0, 0]}>
+                <Bar dataKey="count" radius={[6, 6, 0, 0]} isAnimationActive={false}>
                   {typeDistributionData.map((entry, idx) => (
                     <Cell key={entry.type} fill={TYPE_COLORS[idx % TYPE_COLORS.length]} />
                   ))}

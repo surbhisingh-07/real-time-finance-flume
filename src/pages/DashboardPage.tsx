@@ -152,9 +152,6 @@ export const DashboardPage: React.FC = () => {
               <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
               SYSTEM ONLINE
             </span>
-            <span className="rounded border border-slate-700 bg-slate-800/80 px-2 py-0.5 font-mono text-[10px] text-slate-300">
-              Academic Simulation / Prototype
-            </span>
           </div>
           <p className="mt-1 text-xs text-slate-400">
             {isStreaming

@@ -37,9 +37,6 @@ export const Navbar: React.FC = () => {
           <div>
             <div className="flex items-center gap-2">
               <span className="text-base font-bold tracking-tight text-white">BankPulse</span>
-              <span className="hidden rounded border border-cyan-500/30 bg-cyan-500/10 px-1.5 py-0.5 font-mono text-[10px] font-medium text-cyan-300 sm:inline-block">
-                PROTOTYPE
-              </span>
             </div>
             <p className="text-[11px] text-slate-400">Apache Flume Telemetry</p>
           </div>

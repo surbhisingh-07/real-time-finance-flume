@@ -58,8 +58,24 @@ const INITIAL_SINK_LOGS = BASELINE_TRANSACTIONS.map(
     `INFO sink.LoggerSink: Event: { headers:{} body: ${t.id} | ${t.customerId} | ₹${t.amount.toLocaleString('en-IN')} | ${t.type} | ${t.status} }`
 );
 
+const VALID_PAGES: PageId[] = [
+  'home',
+  'dashboard',
+  'architecture',
+  'analytics',
+  'simulator',
+  'testing',
+  'future-work',
+  'about',
+];
+
+function getInitialPage(): PageId {
+  const param = new URLSearchParams(window.location.search).get('page') as PageId | null;
+  return param && VALID_PAGES.includes(param) ? param : 'home';
+}
+
 export const SimulationProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  const [activePage, setActivePageState] = useState<PageId>('home');
+  const [activePage, setActivePageState] = useState<PageId>(getInitialPage);
   const [transactions, setTransactions] = useState<Transaction[]>(BASELINE_TRANSACTIONS);
   const [malformedLogs, setMalformedLogs] = useState<string[]>([]);
   const [isStreaming, setIsStreaming] = useState<boolean>(false);
@@ -212,6 +228,9 @@ export const SimulationProvider: React.FC<{ children: React.ReactNode }> = ({ ch
 
   const setActivePage = useCallback((page: PageId) => {
     setActivePageState(page);
+    const url = new URL(window.location.href);
+    url.searchParams.set('page', page);
+    window.history.replaceState({}, '', url.toString());
     window.scrollTo({ top: 0, behavior: 'smooth' });
 
     // Start simulated live stream gently after first visit to live dashboard or analytics

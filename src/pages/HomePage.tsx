@@ -58,7 +58,7 @@ export const HomePage: React.FC = () => {
             <div className="lg:col-span-7">
               <div className="inline-flex items-center gap-2 rounded-full border border-blue-500/30 bg-blue-500/10 px-3.5 py-1.5 text-xs font-medium text-cyan-300">
                 <span className="h-2 w-2 rounded-full bg-cyan-400 animate-pulse" />
-                Academic Simulation / Prototype · Sapthagiri NPS University
+                Real-Time Financial Ingestion · Apache Flume
               </div>
 
               <h1 className="mt-5 text-3xl font-extrabold tracking-tight text-white sm:text-5xl lg:leading-[1.12]">
@@ -73,8 +73,8 @@ export const HomePage: React.FC = () => {
               </p>
 
               <p className="mt-4 max-w-2xl text-sm leading-relaxed text-slate-300 sm:text-base">
-                An academic prototype demonstrating real-time ingestion and analysis of financial
-                transaction data using Apache Flume’s Source–Channel–Sink architecture.
+                Real-time ingestion and analysis of financial transaction data using Apache Flume’s
+                Source–Channel–Sink architecture.
               </p>
 
               <div className="mt-7 flex flex-wrap items-center gap-3.5">
